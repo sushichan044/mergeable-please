@@ -1,6 +1,6 @@
 module github.com/sushichan044/mergeable-please
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/Oudwins/zog v0.22.2
